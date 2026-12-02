@@ -4,6 +4,16 @@
 
 Proudcat Forge 是 ProudCat98 维护的个人 AI Agent Skill 资源库，优先支持 OpenAI Codex。每个 Skill 把一项可复用的工作流程、它需要的资料和版本信息放在同一个目录。使用者可以只安装手头任务需要的能力，维护者可以单独更新其中一项。
 
+## 安装到 Codex
+
+在要使用 Skill 的项目目录运行（需要 Git 和 Node.js 22.20 或更高版本）。
+
+```sh
+npx skills add ProudCat98/ProudcatForge
+```
+
+出现选择时，选 `forge-skill-authoring`、`Codex` 和 `Project`（当前项目）。想在自己的所有项目中使用，可以在命令末尾加 `-g`。
+
 ## 可安装的 Skill
 
 <!-- skills:start -->
@@ -25,39 +35,27 @@ Proudcat Forge 是 ProudCat98 维护的个人 AI Agent Skill 资源库，优先�
 | `video` | 视频分析与处理 |
 | `tooling` | Git、Node.js 和开发环境 |
 
-## 安装到 Codex
-
-需要 Node.js 22.20.0 或更高版本、Git 和可访问此源的 GitHub SSH 身份。在目标项目的终端执行下列命令。若需要升级 Node，可用 nvm 为当前终端选用合适版本。
-
-```sh
-node -v
-npx skills --help
-forge_source=git@github.com:ProudCat98/ProudcatForge.git
-npx skills add "$forge_source" --list
-```
-
-| 安装范围 | 命令 | Codex 的发现位置 |
-| --- | --- | --- |
-| 当前项目 | `npx skills add "$forge_source" --skill forge-skill-authoring --agent codex --yes` | `.agents/skills/`，随当前项目使用 |
-| 个人全局 | `npx skills add "$forge_source" --skill forge-skill-authoring --agent codex --global --yes` | `~/.agents/skills/`，跨项目使用 |
-
-批量选择时在一个 `--skill` 后列出多个名称。以下示例中的 `second_skill` 需要替换为 `--list` 中实际存在的第二项。首版仅发布表中这一项。
+<details>
+<summary>按名称安装、批量安装、更新与卸载</summary>
 
 ```sh
-second_skill='another-published-skill'  # 替换为已发布的第二个名称
-npx skills add "$forge_source" --skill forge-skill-authoring "$second_skill" --agent codex --global --yes
+# 只安装指定 Skill 到当前项目的 Codex
+npx skills add ProudCat98/ProudcatForge --skill forge-skill-authoring -a codex -y
+
+# 批量安装时，在 --skill 后列出清单中的多个名称（第二项发布后可用）
+npx skills add ProudCat98/ProudcatForge --skill forge-skill-authoring SECOND_SKILL -a codex -y
+
+# 安装仓库当前的全部 Skill
+npx skills add ProudCat98/ProudcatForge --skill '*' -a codex -y
+
+# 更新或卸载当前项目中的这项 Skill
+npx skills update forge-skill-authoring --project
+npx skills remove forge-skill-authoring --yes
 ```
 
-用带引号的 `'*'` 安装这个来源的全部 Skill。CLI 默认采用共享目录与链接，文件系统需要独立副本时可加 `--copy`。
+卸载会移除当前项目中各 Agent 共用的这项 Skill。个人级管理、SSH 与故障排查见[安装指南](docs/installation.md)。
 
-```sh
-npx skills add "$forge_source" --skill '*' --agent codex --global --yes
-npx skills check
-npx skills update forge-skill-authoring --global
-npx skills remove forge-skill-authoring --global --yes
-```
-
-项目级更新使用 `--project`，项目级卸载省略 `--global`。上面的卸载命令会移除选定作用域内各 Agent 共用的这项 Skill。私库鉴权、保留其他 Agent 安装的方法及安装后核对见[安装指南](docs/installation.md)。
+</details>
 
 ## 仓库结构
 
