@@ -21,6 +21,7 @@
 
 ## 仓库维护
 
+- `ProudCat98/ProudcatForge` 是本库 Skill 的唯一维护源。更新已有 Skill 时只编辑本仓库的 `skills/<name>/`。本机与其他项目中的安装副本通过分发工具获取已发布的修改。
 - 所有可分发 Skill 平铺在 `skills/`。每个独立目录遵循 Agent Skills 标准，包含带 YAML frontmatter 的 `SKILL.md` 和 Forge 的 `skill.json`。文档优先使用中文。
 - 新增前查 Catalog 和相邻 Skill 的描述。修改范围限于本次需求涉及的 Skill、工具及其生成结果。随包资源使用独立安装后仍可解析的相对路径。
 - 名称、触发描述只在 frontmatter 维护。修改已发布 Skill 时更新其 SemVer 版本，检查触发边界和实际输出。

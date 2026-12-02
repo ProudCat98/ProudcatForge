@@ -79,6 +79,8 @@ docs/                      架构、安装、Skill、Catalog、版本指南
 
 ## 新建、贡献和校验
 
+`ProudCat98/ProudcatForge` 是本库所有 Skill 的唯一维护源。更新已有 Skill 时，只改仓库里的 `skills/<name>/`，将改动、版本和生成的清单一起提交。推送到 `main` 后，可以在 GitHub 上查看每次更新及其差异。[仓库提交历史](https://github.com/ProudCat98/ProudcatForge/commits/main/) · [playable-game-mockups 的更新记录](https://github.com/ProudCat98/ProudcatForge/commits/main/skills/playable-game-mockups/)
+
 1. 先在上方列表核对已有能力和触发条件，确定一个可以独立验收的交付物。
 2. 将 `templates/skill-template/` 复制到新的 `skills/<name>/` 目录。为新 Skill 取唯一的英文 kebab-case 名称，在 `SKILL.md` 中写触发描述和工作流程，在 `skill.json` 中填写分类、标签、支持的 Agent、状态和独立 SemVer 版本。
 3. 在仓库根目录运行下列命令，核对改动后将 Skill、生成的 Catalog 和本页列表一起提交。CI 会重新检查已提交内容。
