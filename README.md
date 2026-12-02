@@ -29,16 +29,19 @@ npx skills add ProudCat98/ProudcatForge
 | Skill | 用途与触发条件 | 版本 | 分类 | 状态 |
 | --- | --- | --- | --- | --- |
 | [forge-skill-authoring](skills/forge-skill-authoring/SKILL.md) | 为 Proudcat Forge 创建、修改和验收独立 Agent Skill。在编写 SKILL.md、调整触发描述、拆分参考资料、打包脚本或资源，以及检查元数据、版本、职责重叠或同步 Skill Catalog 时使用。 | 0.1.0 | agent-workflow | experimental |
+| [playable-game-mockups](skills/playable-game-mockups/SKILL.md) | 制作或修改试玩游戏与可玩广告的首帧和流程效果图。适用于从提案整理关键状态、建立可编辑的分层 PSD、让横竖屏共用美术资源并适配布局，以及从现有 PSD 按状态导出效果图。 | 0.1.0 | game-development | experimental |
 
 <!-- skills:end -->
 
 程序可直接读取 [Skill Catalog](catalog/skills.json)。分类、标签、支持的 Agent 和生命周期状态都在每个条目中。
 
+使用 `playable-game-mockups` 制作或修改 PSD 时，需要能编辑图层、更新链接智能对象并切换图层复合的工具，例如 Photoshop。
+
 | 分类 | 范围 |
 | --- | --- |
 | `agent-workflow` | Agent 协作、Codex 工作流、Skill 创作 |
 | `development` | 软件开发和工程实践 |
-| `game-development` | 游戏系统、Cocos 和 Shader |
+| `game-development` | 游戏系统、Cocos、Shader，以及体现玩法状态与横竖屏适配的游戏效果图 |
 | `automation` | 批处理与自动化工作流 |
 | `video` | 视频分析与处理 |
 | `tooling` | Git、Node.js 和开发环境 |
@@ -47,8 +50,8 @@ npx skills add ProudCat98/ProudcatForge
 <summary>批量安装、更新与卸载</summary>
 
 ```sh
-# 批量安装时，在 --skill 后列出清单中的多个名称（第二项发布后可用）
-npx skills add ProudCat98/ProudcatForge --skill forge-skill-authoring SECOND_SKILL -a codex -y
+# 安装 Skill 创作和试玩游戏效果图两项能力
+npx skills add ProudCat98/ProudcatForge --skill forge-skill-authoring playable-game-mockups -a codex -y
 
 # 安装仓库当前的全部 Skill
 npx skills add ProudCat98/ProudcatForge --skill '*' -a codex -y
@@ -92,4 +95,4 @@ npm test
 
 ## 未来规划
 
-本阶段交付 GitHub 分发、Skill 创作流程和自动校验。后续随使用需求增加多仓库来源、版本历史、兼容性与依赖信息。DevPilot 将能够读取同一份 JSON 目录实现检索和批量管理。图片生成和美术设计类 Skill 继续由各自的专业仓库维护。[架构](docs/architecture.md) · [Catalog 格式](docs/catalog-format.md)
+本阶段交付 GitHub 分发、Skill 创作流程和自动校验。后续随使用需求增加多仓库来源、版本历史、兼容性与依赖信息。DevPilot 将能够读取同一份 JSON 目录实现检索和批量管理。通用修图、图像生成和美术设计类 Skill 继续由各自的专业仓库维护。[架构](docs/architecture.md) · [Catalog 格式](docs/catalog-format.md)

@@ -16,6 +16,22 @@
       ],
       "status": "experimental",
       "path": "skills/forge-skill-authoring"
+    },
+    {
+      "name": "playable-game-mockups",
+      "description": "制作或修改试玩游戏与可玩广告的首帧和流程效果图。适用于从提案整理关键状态、建立可编辑的分层 PSD、让横竖屏共用美术资源并适配布局，以及从现有 PSD 按状态导出效果图。",
+      "version": "0.1.0",
+      "category": "game-development",
+      "tags": [
+        "playable-ads",
+        "psd",
+        "mockups"
+      ],
+      "agents": [
+        "codex"
+      ],
+      "status": "experimental",
+      "path": "skills/playable-game-mockups"
     }
   ]
 }

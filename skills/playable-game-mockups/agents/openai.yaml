@@ -1,0 +1,4 @@
+interface:
+  display_name: "试玩游戏效果图制作"
+  short_description: "用分层 PSD 制作与修改游戏效果图，让横竖屏共用素材并分别适配布局"
+  default_prompt: "用 $playable-game-mockups 根据提案和已确认的首帧，制作可编辑的试玩游戏流程效果图。"

@@ -31,12 +31,14 @@ description: 为 Proudcat Forge 创建和修改独立 Agent Skill。在编写入
 | --- | --- |
 | `agent-workflow` | Agent 协作、Codex 和 Skill 创作工作流 |
 | `development` | 软件与工程开发 |
-| `game-development` | 游戏系统、Cocos 或 Shader |
+| `game-development` | 游戏系统、Cocos、Shader，以及围绕玩法状态制作的游戏交付物 |
 | `automation` | 批处理及自动化工作流 |
 | `video` | 视频分析与处理 |
 | `tooling` | Git、Node.js 和开发环境 |
 
 每个 Skill 选一个最贴近主要产出的分类，其他关联概念放入标签。新增分类时更新 Catalog Schema、对应文档及校验用例，目录仍保持平铺。
+
+例如，试玩游戏效果图要表达玩家动作与反馈，并在横竖屏中保留操作空间。它交付按玩法状态导出的画面或可编辑的游戏主稿，归入 `game-development`。通用修图、图像生成等可跨行业使用的能力继续由专业美术仓库维护。
 
 ## 随包资源
 

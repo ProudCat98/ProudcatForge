@@ -6,7 +6,7 @@
 npx skills add ProudCat98/ProudcatForge
 ```
 
-如果 CLI 显示选择界面，选 `forge-skill-authoring`、`Codex` 和 `Project`。这是公开仓库，安装时可以直接使用上面的仓库名。希望在多个项目中使用它，可以在命令末尾加 `-g`，或在选择安装范围时选 `Global`。
+如果 CLI 显示选择界面，勾选需要的 Skill，再选 `Codex` 和 `Project`。这是公开仓库，安装时可以直接使用上面的仓库名。希望在多个项目中使用它，可以在命令末尾加 `-g`，或在选择安装范围时选 `Global`。
 
 ## 指定 Skill 和安装位置
 
