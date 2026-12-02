@@ -6,13 +6,21 @@ Proudcat Forge 是 ProudCat98 维护的个人 AI Agent Skill 资源库，优先�
 
 ## 安装到 Codex
 
-在要使用 Skill 的项目目录运行（需要 Git 和 Node.js 22.20 或更高版本）。
+在目标项目目录任选一种方式安装。需要 Git 和 Node.js 22.20 或更高版本。
+
+**只安装一个 Skill** 时，用 `--skill` 指定名称。下面以 `forge-skill-authoring` 为例。
+
+```sh
+npx skills add ProudCat98/ProudcatForge --skill forge-skill-authoring
+```
+
+**从列表中选择** 时，只需提供仓库名。
 
 ```sh
 npx skills add ProudCat98/ProudcatForge
 ```
 
-出现选择时，选 `forge-skill-authoring`、`Codex` 和 `Project`（当前项目）。想在自己的所有项目中使用，可以在命令末尾加 `-g`。
+默认安装到当前项目。出现安装选项时，选 `Codex` 和 `Project`。想在自己的所有项目中使用，在安装命令末尾加 `-g`。只查看可用名称可运行 `npx skills add ProudCat98/ProudcatForge --list`。
 
 ## 可安装的 Skill
 
@@ -36,12 +44,9 @@ npx skills add ProudCat98/ProudcatForge
 | `tooling` | Git、Node.js 和开发环境 |
 
 <details>
-<summary>按名称安装、批量安装、更新与卸载</summary>
+<summary>批量安装、更新与卸载</summary>
 
 ```sh
-# 只安装指定 Skill 到当前项目的 Codex
-npx skills add ProudCat98/ProudcatForge --skill forge-skill-authoring -a codex -y
-
 # 批量安装时，在 --skill 后列出清单中的多个名称（第二项发布后可用）
 npx skills add ProudCat98/ProudcatForge --skill forge-skill-authoring SECOND_SKILL -a codex -y
 
