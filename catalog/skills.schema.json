@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Proudcat Forge Skill Catalog",
+  "type": "object",
+  "required": ["schemaVersion", "skills"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "skills": { "type": "array", "items": { "$ref": "#/definitions/skill" } }
+  },
+  "definitions": {
+    "stringArray": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "\\S" }
+    },
+    "skill": {
+      "type": "object",
+      "required": ["name", "description", "version", "category", "tags", "agents", "status", "path"],
+      "properties": {
+        "name": { "type": "string", "maxLength": 64, "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "description": { "type": "string", "maxLength": 1024, "pattern": "\\S" },
+        "version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(\\.(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*)?(\\+[0-9A-Za-z-]+(\\.[0-9A-Za-z-]+)*)?$"
+        },
+        "category": { "enum": ["agent-workflow", "development", "game-development", "automation", "video", "tooling"] },
+        "tags": { "$ref": "#/definitions/stringArray" },
+        "agents": { "$ref": "#/definitions/stringArray" },
+        "status": { "enum": ["experimental", "stable", "deprecated"] },
+        "path": { "type": "string", "pattern": "^skills/[a-z0-9]+(-[a-z0-9]+)*$" }
+      }
+    }
+  }
+}

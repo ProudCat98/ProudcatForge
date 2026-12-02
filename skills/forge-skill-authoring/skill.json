@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "category": "agent-workflow",
+  "tags": ["agent-skills", "codex", "authoring"],
+  "agents": ["codex"],
+  "status": "experimental"
+}

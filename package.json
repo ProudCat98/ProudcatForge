@@ -1,0 +1,21 @@
+{
+  "name": "proudcat-forge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "scripts": {
+    "catalog:build": "node tools/build-catalog.mjs",
+    "catalog:check": "node tools/build-catalog.mjs --check",
+    "validate": "node tools/validate-skills.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.0",
+    "ajv": "^8.20.0",
+    "marked": "^17.0.6",
+    "yaml": "^2.8.3"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.agents/
+.codex/
+.aws/
+.env
+.env.*
+!.env.example
+npm-debug.log*

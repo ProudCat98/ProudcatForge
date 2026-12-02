@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "skills": [
+    {
+      "name": "forge-skill-authoring",
+      "description": "为 Proudcat Forge 创建、修改和验收独立 Agent Skill。在编写 SKILL.md、调整触发描述、拆分参考资料、打包脚本或资源，以及检查元数据、版本、职责重叠或同步 Skill Catalog 时使用。",
+      "version": "0.1.0",
+      "category": "agent-workflow",
+      "tags": [
+        "agent-skills",
+        "codex",
+        "authoring"
+      ],
+      "agents": [
+        "codex"
+      ],
+      "status": "experimental",
+      "path": "skills/forge-skill-authoring"
+    }
+  ]
+}
